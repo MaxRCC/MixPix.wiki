@@ -7,4 +7,6 @@ We propose a development of a mixed signal circuit, which processes signals from
  	 	 	
 Figure 1 shows the Capacitive Transimpedance Amplifier (CTIA) which integrates the photodetector currents and outputs a voltage that represents either the pixel value or the difference between horizontally-adjacent pixels. The switches can control the orientation of the integration capacitor.
 
+![](https://efabless-user-uploads.s3.amazonaws.com/adb4ce66-195b-4558-b5c0-209163a1e411/Fig6.png)
+
 
